@@ -1,15 +1,15 @@
-// // Hoisting
-// console.log(a)
-// var a=10
+// Hoisting
+console.log(a)
+var a=10
 
-// console.log(a)
-// let a=10
+console.log(a)
+let a=10
 
-// console.log(a)
-// const a=10
+console.log(a)
+const a=10
 
 
-// Scope
+Scope
 
 {
     var x=25;
@@ -35,5 +35,4 @@ console.log(x);
     console.log(x);
 }
 console.log(x);
-
 
